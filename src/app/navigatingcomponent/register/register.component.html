@@ -1,0 +1,7 @@
+<form [formGroup]="FormGroup" (ngSubmit)="onsubmit()">
+    <input type="text " placeholder="enterid" formControlName="id">
+    <input type="text " placeholder="enterdname" formControlName="dname">
+    <input type="text " placeholder="enterdprice" formControlName="dprice">
+     <input type="text " placeholder="enterdrating" formControlName="drating">
+     <button type="submit" [disabled]="FormGroup">Submit</button>
+</form>
